@@ -1,0 +1,10 @@
+{
+  "name": "Centelha 3D",
+  "short_name": "Centelha 3D",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#05060f",
+  "theme_color": "#05060f",
+  "lang": "pt-BR"
+}
